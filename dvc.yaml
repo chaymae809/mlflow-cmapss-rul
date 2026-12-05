@@ -1,0 +1,9 @@
+stages:
+  prepare:
+    cmd: python src/data.py
+    deps:
+    - data/raw
+    - src/config.py
+    - src/data.py
+    outs:
+    - data/processed
